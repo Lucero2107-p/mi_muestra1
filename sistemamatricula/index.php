@@ -9,7 +9,7 @@
 <body>
     <div class="container">
 
-    <h1>SISTEMA DE MATRICULA</h1>
+    <h1>SISTEMA DE MATRICULA2</h1>
 <?php
 if (isset($_GET["error"])) {
   echo "<div class='error'>" . htmlspecialchars($_GET["error"]) . "</div>";
